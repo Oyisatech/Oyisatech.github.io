@@ -1,179 +1,472 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5463706058645516"
-     crossorigin="anonymous"></script>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OyisaTech - Oyisa Landu | App Creator | Founder of Oyisa Tech</title>
-<meta name="description" content="OyisaTech is a South African technology brand founded by Oyisa Landu. Creator of SA Opportunity Hub by Oyisa. Building digital solutions, websites, apps, e-commerce.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d19">
+
+<title>OyisaTech | Dream. Build. Grow.</title>
+<meta name="description" content="OyisaTech is a South African technology business building modern websites and Android applications for businesses and communities.">
+
 <style>
-body{margin:0;font-family:sans-serif;background:#0a0e14;color:white;padding:16px;line-height:1.7}
-.btn{background:#38bdf8;color:#000;padding:14px 26px;border-radius:10px;text-decoration:none;display:inline-block;font-weight:bold;margin:10px 5px}
-.btn-outline{border:1px solid #38bdf8;color:#38bdf8;background:transparent}
-.card{background:#111a2e;border:1px solid #1e2f4a;border-radius:16px;padding:18px;margin:14px 0}
-.founder{display:flex;align-items:center;gap:12px;background:#111a2e;border:1px solid #1e2f4a;border-radius:16px;padding:16px;margin:15px 0}
-.founder img{width:80px;height:80px;border-radius:50%}
-.about{background:#0f172a;border:1px solid #1e2f4a;border-radius:16px;padding:22px;margin:20px 0}
-.hub{background:linear-gradient(135deg,#0f1d32,#162a4d);border:1.5px solid #38bdf8;border-radius:18px;padding:22px;margin:22px 0;text-align:center}
-h2{color:#38bdf8}
-h3{color:#e2e8f0;margin-top:24px}
-ul{color:#cbd5e1}
+:root {
+  --bg:#080d19;
+  --card:#101a2d;
+  --blue:#3185ff;
+  --white:#f5f8ff;
+  --muted:#a7b3c8;
+}
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+html {scroll-behavior:smooth;}
+body {
+  background:var(--bg);
+  color:var(--white);
+  font-family:Arial,sans-serif;
+  line-height:1.7;
+}
+a {text-decoration:none;color:inherit;}
+
+header {
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(8,13,25,.97);
+  border-bottom:1px solid #1d2c44;
+  padding:15px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.logo {
+  font-size:27px;
+  font-weight:900;
+}
+.logo span {color:var(--blue);}
+nav {
+  display:flex;
+  gap:22px;
+}
+nav a {
+  color:#c4cee0;
+  font-size:14px;
+}
+nav a:hover {color:var(--blue);}
+.menu {
+  display:none;
+  background:none;
+  color:white;
+  border:1px solid #40516c;
+  padding:7px 12px;
+  border-radius:6px;
+  font-size:20px;
+}
+
+.hero {
+  min-height:600px;
+  padding:100px 8%;
+  display:flex;
+  align-items:center;
+  background:radial-gradient(ellipse at 85% 30%,#153c78 0%,transparent 45%);
+}
+.hero-content {max-width:780px;}
+.tag {
+  color:#77b3ff;
+  border:1px solid #28599c;
+  padding:7px 15px;
+  border-radius:30px;
+  display:inline-block;
+  font-size:13px;
+}
+h1 {
+  font-size:clamp(43px,7vw,76px);
+  line-height:1.1;
+  margin:25px 0;
+}
+h1 span,.blue {color:var(--blue);}
+.hero p {
+  color:var(--muted);
+  max-width:600px;
+  font-size:17px;
+}
+.actions {
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-top:30px;
+}
+.btn {
+  display:inline-block;
+  background:var(--blue);
+  color:white;
+  padding:13px 23px;
+  border-radius:8px;
+  font-weight:bold;
+  transition:.2s;
+}
+.btn:hover {
+  transform:translateY(-3px);
+  background:#1769e7;
+}
+.btn-outline {
+  background:transparent;
+  border:1px solid #47658c;
+}
+
+section {padding:80px 8%;}
+.section-heading {
+  text-align:center;
+  margin-bottom:45px;
+}
+.section-heading h2 {
+  font-size:34px;
+  margin-bottom:10px;
+}
+.section-heading p {color:var(--muted);}
+
+.about,.contact {
+  background:#0c1424;
+}
+.about-text {
+  max-width:760px;
+  margin:auto;
+  color:var(--muted);
+  text-align:center;
+}
+.cards {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:22px;
+}
+.card {
+  background:var(--card);
+  padding:28px;
+  border:1px solid #1d2c44;
+  border-radius:13px;
+  transition:.3s;
+}
+.card:hover {
+  transform:translateY(-5px);
+  border-color:var(--blue);
+}
+.card h3 {margin:12px 0;}
+.card p {
+  color:var(--muted);
+  font-size:14px;
+}
+.card-icon {font-size:30px;}
+.project-label {
+  color:#77b3ff;
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+.project-link {
+  color:#78b5ff;
+  display:inline-block;
+  margin-top:15px;
+  font-weight:bold;
+}
+
+/* CLIENT REVIEWS */
+.review-card {
+  max-width:750px;
+  margin:auto;
+  background:linear-gradient(145deg,#13233d,#101a2d);
+  border:1px solid #29456a;
+  border-radius:16px;
+  padding:35px;
+  box-shadow:0 15px 40px rgba(0,0,0,.2);
+}
+.stars {
+  color:#ffc107;
+  font-size:25px;
+  letter-spacing:4px;
+}
+.review-text {
+  color:#f5f8ff;
+  font-size:17px;
+  line-height:1.9;
+  margin:20px 0;
+}
+.review-divider {
+  border:0;
+  border-top:1px solid #30425d;
+  margin:22px 0;
+}
+.reviewer {
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+.reviewer-avatar {
+  width:48px;
+  height:48px;
+  border-radius:50%;
+  background:#245ca5;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:bold;
+  font-size:20px;
+}
+.reviewer p {
+  color:var(--muted);
+  font-size:13px;
+}
+.google-label {
+  display:inline-block;
+  margin-top:18px;
+  color:#77b3ff;
+  font-size:13px;
+}
+
+.contact {text-align:center;}
+.contact p {
+  color:var(--muted);
+  margin:12px auto 25px;
+}
+footer {
+  padding:30px 8%;
+  text-align:center;
+  border-top:1px solid #1d2c44;
+  color:var(--muted);
+  font-size:13px;
+}
+footer strong {color:white;}
+
+@media(max-width:700px) {
+  header {flex-wrap:wrap;}
+  .menu {display:block;}
+  nav {
+    display:none;
+    width:100%;
+    flex-direction:column;
+    padding:20px 0 5px;
+  }
+  nav.open {display:flex;}
+  .hero {
+    min-height:520px;
+    padding:75px 7%;
+  }
+  section {padding:65px 7%;}
+  .section-heading h2 {font-size:29px;}
+  .review-card {padding:23px;}
+}
 </style>
 </head>
+
 <body>
 
-<h1 style="margin-bottom:0">OyisaTech - <span style="color:#38bdf8">Roodepoort</span></h1>
-<p style="color:#94a3b8;margin-top:4px">Building Digital Solutions. Turning Ideas into Reality.</p>
-<p style="color:#94a3b8;font-size:13px">Founder: Oyisa Landu</p>
+<header>
+  <a href="#home" class="logo">Oyisa<span>Tech.</span></a>
+  <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
 
-<a class="btn" href="https://wa.me/27634800609">WhatsApp: 063 480 0609</a>
-<a class="btn btn-outline" href="mailto:oyisatech@gmail.com">Email Us</a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-<div class="founder">
-<img src="oyisa.jpg" onerror="this.src='https://ui-avatars.com/api/?name=Oyisa+Landu&background=38bdf8&color=000'">
-<div><b>Oyisa Landu</b><br><span style="color:#94a3b8;font-size:13px">Founder & CEO - OyisaTech</span></div>
-</div>
+<main>
 
-<!-- BIG SA OPPORTUNITY HUB -->
-<div class="hub">
-<div style="font-size:32px">🎓</div>
-<h2 style="margin:8px 0">SA Opportunity Hub by Oyisa</h2>
-<p style="color:#cbd5e1;margin-top:0">Bursaries, Jobs, Learnerships & Opportunities for South Africans</p>
-<p style="color:#94a3b8;font-size:13px">Created by Oyisa Landu to help students discover opportunities</p>
-<a class="btn" href="https://sites.google.com/view/sa-opportunity-hub-by-oyisa/home" target="_blank" style="font-size:16px;padding:16px 30px;margin-top:12px">🚀 Visit SA Opportunity Hub</a>
-<p style="margin-top:10px"><a href="https://sites.google.com/view/sa-opportunity-hub-by-oyisa/home" target="_blank" style="color:#38bdf8;font-size:13px">https://sites.google.com/view/sa-opportunity-hub-by-oyisa/home</a></p>
-</div>
+<!-- HOME -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="tag">SOUTH AFRICAN TECHNOLOGY BUSINESS</span>
 
-<!-- YOUR NEW ABOUT US -->
-  
-<!-- OYISATECH KNOWLEDGE HUB -->
-<div class="hub">
-  <div style="font-size:32px">📚</div>
-  <h2 style="margin:8px 0">OyisaTech Knowledge Hub</h2>
-  <p style="color:#cbd5e1">
-    Practical articles, technology tips, business advice,
-    career guidance and opportunities for young South Africans.
-  </p>
-  <a class="btn" href="knowledge-hub.html">
-    📖 Explore Knowledge Hub
+    <h1>Building Ideas.<br>Creating <span>Solutions.</span></h1>
+
+    <p>
+      Welcome to OyisaTech. We build modern websites and Android
+      applications that help businesses grow and connect with people.
+      Your idea deserves a digital future.
+    </p>
+
+    <div class="actions">
+      <a class="btn" href="#contact">Start a Project →</a>
+      <a class="btn btn-outline" href="#projects">Explore Our Work</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="section-heading">
+    <h2>About <span class="blue">OyisaTech</span></h2>
+    <p>Dream. Build. Grow.</p>
+  </div>
+
+  <div class="about-text">
+    <p>
+      OyisaTech is a South African technology business focused on
+      building digital solutions that make a difference.
+      We believe technology should create opportunities, solve
+      everyday problems and help people move forward.
+    </p>
+    <br>
+    <p>
+      Our vision goes beyond building websites and applications.
+      We want to contribute to a future where more young people
+      can access technology, innovation and opportunity.
+    </p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-heading">
+    <h2>What We <span class="blue">Do</span></h2>
+    <p>Digital solutions designed to help you grow.</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-icon">🌐</div>
+      <h3>Website Development</h3>
+      <p>
+        Modern, responsive websites for businesses,
+        brands and entrepreneurs.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">📱</div>
+      <h3>Android Applications</h3>
+      <p>
+        Practical Android applications designed
+        around your ideas and business needs.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="about" id="projects">
+  <div class="section-heading">
+    <h2>Our <span class="blue">Projects</span></h2>
+    <p>Ideas turned into real digital solutions.</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <span class="project-label">Youth opportunities</span>
+      <h3>SA Opportunity Hub</h3>
+      <p>
+        A platform helping South African youth discover
+        bursaries, jobs and learnership opportunities.
+      </p>
+      <a class="project-link"
+      href="https://sites.google.com/view/sa-opportunity-hub-by-oyisatech/home"
+      target="_blank">Explore Project →</a>
+    </div>
+
+    <div class="card">
+      <span class="project-label">Property platform</span>
+      <h3>Gauteng Rooms & Rentals</h3>
+      <p>
+        A platform connecting people searching for
+        accommodation with landlords in Gauteng.
+      </p>
+      <a class="project-link"
+      href="https://oyisatech.github.io/Rooms-and-rentals-in-Gauteng-/"
+      target="_blank">Visit Website →</a>
+    </div>
+
+    <div class="card">
+      <span class="project-label">Business website</span>
+      <h3>Milly's Cakes</h3>
+      <p>
+        A digital presence for a cake business,
+        helping customers discover its products.
+      </p>
+      <a class="project-link"
+      href="https://oyisatech.github.io/Milly-cakes-/"
+      target="_blank">Visit Website →</a>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="section-heading">
+    <h2>What Our Clients <span class="blue">Say</span></h2>
+    <p>Real feedback. Real experiences. Real relationships.</p>
+  </div>
+
+  <div class="review-card">
+
+    <div class="stars">★★★★★</div>
+
+    <p class="review-text">
+      "What a great experience, absolutely amazing.
+      He built my website from scratch it came out way
+      better than I had even imagined. Oyisa is very
+      creative, fast and PROFESSIONAL very easy to work
+      with. Highly recommend 👌"
+    </p>
+
+    <hr class="review-divider">
+
+    <div class="reviewer">
+      <div class="reviewer-avatar">M</div>
+      <div>
+        <h3>Milcent Ndlovu</h3>
+        <p>Client – Milly's Cakes</p>
+      </div>
+    </div>
+
+    <span class="google-label">★ 5-Star Google Review</span>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="section-heading">
+    <h2>Let's Build Something <span class="blue">Great</span></h2>
+    <p>
+      Have an idea or need a digital solution?
+      Let's turn your vision into reality.
+    </p>
+  </div>
+
+  <a class="btn"
+  href="mailto:oyisatech@gmail.com?subject=New%20OyisaTech%20Project">
+    Contact OyisaTech →
   </a>
-</div>
-  
-<div class="about">
-<h2 style="text-align:center;margin-top:0">About Us</h2>
-<h3 style="text-align:center;color:white">Welcome to OyisaTech 🚀<br><span style="color:#94a3b8;font-size:16px">Building Digital Solutions. Turning Ideas into Reality.</span></h3>
 
-<p>OyisaTech is a South African technology brand founded by Oyisa Landu, with a vision to make technology more accessible to businesses, entrepreneurs, and individuals.</p>
-<p>We believe that every great idea deserves an opportunity to grow. Our goal is to help turn ideas into practical digital solutions that make businesses more accessible, efficient, and ready for the future.</p>
+  <p>Email: oyisatech@gmail.com</p>
+</section>
 
-<h3>Our Story</h3>
-<p>OyisaTech was founded from a passion for technology, creativity, and innovation. As a self-taught app creator, Oyisa Landu began exploring how mobile technology and digital platforms could solve everyday problems and create new opportunities.</p>
-<p>One of the projects developed from this journey is SA Opportunity Hub by Oyisa, a platform created to help people discover opportunities.</p>
-<p>This project represents an important step in our journey: learning, building, improving, and turning ideas into reality.</p>
-<p>We believe that you do not need to start with a big office or a large team to begin building something meaningful. What matters is having a vision, the willingness to learn, and the determination to keep moving forward.</p>
+</main>
 
-<!-- OYISATECH - SELLING SECTION - PASTE THIS -->
-<div style="background-color: #0A1128; padding: 25px 18px; font-family: Arial, sans-serif; color: white;">
+<footer>
+  <strong>OyisaTech.</strong>
+  <p>Dream. Build. Grow.</p>
+  <p>© <span id="year"></span> OyisaTech. All rights reserved.</p>
+  <p>Built with vision in South Africa 🇿🇦</p>
+</footer>
 
-  <h2 style="color: white; font-size: 24px; margin-bottom: 20px;">What We Do For You</h2>
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
 
-  <!-- BOX 1 - R750 WEBSITE - TOP SELLER -->
-  <div style="background-color: #13203F; border: 2px solid #2E86FF; border-radius: 15px; padding: 20px; margin-bottom: 15px;">
-    <h3 style="color: #2E86FF; font-size: 20px; margin: 0 0 10px 0;">🧁 Websites for Small Businesses</h3>
-    <p style="font-size: 22px; font-weight: bold; margin: 0 0 5px 0;">R750 Once-Off</p>
-    <p style="font-size: 15px; line-height: 1.5; color: #D1D5DB; margin: 0 0 15px 0;">
-      Menu, photos, WhatsApp ordering.<br>
-      No monthly fee. Ready in 3 days.
-    </p>
-    <a href="https://wa.me/27634800609?text=Hi%20OyisaTech%2C%20I%20want%20a%20R750%20website%20for%20my%20business" 
-       style="display: block; background-color: #2E86FF; color: white; text-align: center; padding: 13px; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: 16px;">
-       WhatsApp Me - Get My Website
-    </a>
-  </div>
-
-  <!-- BOX 2 -->
-  <div style="background-color: #13203F; border-radius: 15px; padding: 20px; margin-bottom: 15px;">
-    <h3 style="color: white; font-size: 18px; margin: 0 0 8px 0;">📱 Business Apps</h3>
-    <p style="font-size: 15px; line-height: 1.5; color: #D1D5DB; margin: 0;">
-      Booking, Menu, Ordering & Delivery.<br>
-      Ask for a quote on WhatsApp.
-    </p>
-  </div>
-
-  <!-- BOX 3 -->
-  <div style="background-color: #13203F; border-radius: 15px; padding: 20px; margin-bottom: 15px;">
-    <h3 style="color: white; font-size: 18px; margin: 0 0 8px 0;">🛒 Online Shops</h3>
-    <p style="font-size: 15px; line-height: 1.5; color: #D1D5DB; margin: 0;">
-      Sell your products online.<br>
-      Ask for a quote on WhatsApp.
-    </p>
-  </div>
-
-  <p style="font-size: 13px; color: #9CA3AF; text-align: center; margin-top: 10px;">
-    OyisaTech - Roodepoort | oyisatech@gmail.com
-  </p>
-
-</div>
-<!-- END -->
-<p style="color:#94a3b8;font-size:13px">Our available services depend on the project requirements and our current development capabilities.</p>
-
-<h3>Our Mission</h3>
-<p>Our mission is to use technology and creativity to help businesses and individuals bring their ideas to life through practical, accessible, and user-friendly digital solutions.</p>
-
-<h3>Our Vision</h3>
-<p>Our vision is to grow OyisaTech into a trusted South African technology brand known for innovation, reliability, creativity, and solutions that make a difference.</p>
-
-<h3>Why OyisaTech?</h3>
-<p>We believe in starting small, learning continuously, and building with purpose.</p>
-<p>Every project is an opportunity to improve, solve problems, and create something valuable. We aim to approach our work with honesty, dedication, and a commitment to continuous growth.</p>
-
-<h3>Meet the Founder</h3>
-<p><b>Oyisa Landu — Founder of OyisaTech</b></p>
-<p>Oyisa Landu is a South African aspiring technology entrepreneur and self-taught app creator with an interest in mobile applications, websites, and digital business solutions.</p>
-<p>Through independent learning and hands-on experimentation, Oyisa is developing practical skills and working towards a bigger goal: building a technology business that creates opportunities and helps others turn their ideas into reality.</p>
-<p>The journey is still growing, but the vision remains clear: learn, build, improve, and never stop believing in the power of an idea.</p>
-
-<h3>Let's Build Something Together</h3>
-<p>Do you have a business idea, need a website, or want to explore developing an app?</p>
-<p>We would love to hear about your project and discuss how we might help.</p>
-<p><b>📧 Email: oyisatech@gmail.com</b></p>
-<p style="text-align:center;margin-top:20px"><b>OyisaTech — Your Ideas. Our Innovation. A Better Digital Future.</b></p>
-</div>
-
-<!-- OyisaTech Services - Phone-Friendly Version -->
-<div style="display: flex; flex-direction: column; gap: 14px; margin-top: 20px;">
-
-  <div style="background: #1c2533; border: 1px solid #2a3a4f; border-radius: 18px; padding: 16px 18px; color: white; font-family: sans-serif;">
-    <span style="font-size: 18px;">📱</span> <b>Android App Development</b> - Custom apps for small businesses
-  </div>
-
-  <div style="background: #1c2533; border: 1px solid #2a3a4f; border-radius: 18px; padding: 16px 18px; color: white; font-family: sans-serif;">
-    <span style="font-size: 18px;">🏪</span> <b>Business Apps</b> - Booking, Menu, Ordering & Delivery
-  </div>
-
-  <div style="background: #1c2533; border: 1px solid #2a3a4f; border-radius: 18px; padding: 16px 18px; color: white; font-family: sans-serif;">
-    <span style="font-size: 18px;">🚀</span> <b>Play Store Publishing</b> - We upload & manage your app on Google Play
-  </div>
-
-  <div style="background: #1c2533; border: 1px solid #2a3a4f; border-radius: 18px; padding: 16px 18px; color: white; font-family: sans-serif;">
-    <span style="font-size: 18px;">🔧</span> <b>App Maintenance</b> - Updates, Fixes & Support
-  </div>
-
-</div>
-
-<!-- Keep your Portfolio -->
-  <p><a href="privacy-policy.html">Privacy Policy</a></p>
-<div style="background: #1c2533; border: 1px solid #2a3a4f; border-radius: 18px; padding: 18px; margin-top: 20px; font-family: sans-serif;">
-  <div style="color: white; font-weight: bold; font-size: 17px; margin-bottom: 6px;">Portfolio Concept</div>
-  <div style="color: #3ba3ff; font-size: 14px; margin-bottom: 8px;">SA Opportunity Hub - Bursaries, Jobs & Opportunities</div>
-  <div style="color: #8aa0b8; font-size: 13px; margin-top: 10px;">© 2026 OyisaTech • Roodepoort • 063 480 0609</div>
-</div>
-
+document.querySelectorAll("nav a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.querySelector("nav").classList.remove("open");
+  });
+});
+</script>
 
 </body>
-</html>
-
-    
+      </html>
   
-</body>
-  </html>
